@@ -1,6 +1,6 @@
 # 🎮 Tic-Tac-Toe (React + Vite)
 
-Proyecto del curso **Desarrollo de Software 2025** — implementación completa del clásico *Ta-Te-Ti*, con arquitectura organizada y estructura **Screaming Architecture**.
+Proyecto del curso **React 2025** — implementación completa del clásico *Ta-Te-Ti*, con arquitectura organizada y estructura **Screaming Architecture**.
 
 ---
 
