@@ -1,0 +1,36 @@
+# ────────────── LOGS ──────────────
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ────────────── DEPENDENCIAS Y BUILDS ──────────────
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.cache/
+*.map
+
+# ────────────── ARCHIVOS LOCALES ──────────────
+*.local
+.env
+.env.local
+
+# ────────────── EDITORES ──────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Otros ejercicios que no quiero subir
+01-twitter-follow-card/
